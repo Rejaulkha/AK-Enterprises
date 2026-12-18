@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AK Enterprises - Building demolition and site clearance services. Contact us to discuss your demolition requirements.">
+  <meta name="theme-color" content="#101827">
+  <title>AK Enterprises | Building Demolition, Core Cutting & Site Clearance</title>
+  <style>
+    :root {
+      --navy: #101827;
+      --navy2: #172438;
+      --orange: #f5a623;
+      --paper: #f5f6f8;
+      --ink: #182230;
+      --muted: #647184;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink); background: var(--paper); line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1120px, 92%); margin: auto; }
+    header {
+      background: rgba(16,24,39,.97); color: white; position: sticky;
+      top: 0; z-index: 10; box-shadow: 0 3px 18px #0002;
+    }
+    .nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { font-size: 1.35rem; font-weight: 900; letter-spacing: 1px; }
+    .brand span { color: var(--orange); }
+    nav { display: flex; align-items: center; gap: 22px; font-size: .93rem; }
+    nav a:hover { color: var(--orange); }
+    .menu-btn { display: none; background: none; color: white; border: 1px solid #ffffff55; border-radius: 8px; padding: 8px 12px; font-size: 1rem; }
+    .hero {
+      color: white; min-height: 570px; display: flex; align-items: center;
+      background: linear-gradient(90deg, rgba(9,16,28,.94), rgba(9,16,28,.72)),
+      url('https://images.unsplash.com/photo- строитель?auto=format&fit=crop&w=1800&q=85');
+      background-image: linear-gradient(90deg, rgba(9,16,28,.94), rgba(9,16,28,.72)),
+      url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1800&q=85');
+      background-position: center; background-size: cover;
+    }
+    .hero-content { max-width: 720px; padding: 80px 0; }
+    .eyebrow { color: var(--orange); text-transform: uppercase; letter-spacing: 2px; font-weight: 700; font-size: .82rem; }
+    h1 { font-size: clamp(2.5rem, 7vw, 4.7rem); line-height: 1.05; margin: 14px 0 20px; }
+    h1 span { color: var(--orange); }
+    .hero p { color: #e0e5ed; max-width: 600px; font-size: 1.08rem; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn { display: inline-block; padding: 13px 21px; border-radius: 7px; font-weight: 700; border: 2px solid transparent; }
+    .btn-primary { background: var(--orange); color: #151b24; }
+    .btn-outline { border-color: #ffffff9c; color: white; }
+    .btn:hover { transform: translateY(-2px); }
+    section { padding: 76px 0; }
+    .section-head { text-align: center; max-width: 700px; margin: 0 auto 38px; }
+    .section-head h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 8px 0; color: var(--navy); }
+    .section-head p, .muted { color: var(--muted); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 42px; align-items: center; }
+    .about-image { width: 100%; min-height: 310px; object-fit: cover; border-radius: 14px; }
+    h2 { line-height: 1.2; }
+    .about-copy h2 { color: var(--navy); font-size: 2.2rem; }
+    .check-list { padding: 0; list-style: none; }
+    .check-list li { margin: 12px 0; }
+    .check-list li::before { content: "✓"; color: #d88b08; font-weight: 900; margin-right: 10px; }
+    .services { background: white; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { background: white; border: 1px solid #e7eaf0; border-radius: 13px; padding: 25px; box-shadow: 0 8px 24px #1724380b; }
+    .card .symbol { font-size: 2rem; }
+    .card h3 { margin: 12px 0 7px; color: var(--navy); }
+    .card p { color: var(--muted); margin: 0; }
+    .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .project { border-radius: 12px; overflow: hidden; background: white; box-shadow: 0 8px 24px #17243812; }
+    .project img { display: block; width: 100%; height: 210px; object-fit: cover; }
+    .project div { padding: 16px; }
+    .project h3 { margin: 0 0 4px; }
+    .project p { color: var(--muted); margin: 0; font-size: .92rem; }
+    .note { text-align: center; color: var(--muted); font-size: .88rem; margin-top: 20px; }
+    .why { background: var(--navy); color: white; }
+    .why .section-head h2 { color: white; }
+    .why .section-head p { color: #c4cedb; }
+    .why .card { background: var(--navy2); border-color: #ffffff18; color: white; }
+    .why .card h3 { color: white; }
+    .why .card p { color: #c4cedb; }
+    .contact { background: white; }
+    .contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 30px; }
+    .contact-panel { background: var(--navy); color: white; padding: 28px; border-radius: 14px; }
+    .contact-panel h2 { margin-top: 0; }
+    .contact-panel p { color: #d1d9e4; }
+    .contact-form { display: grid; gap: 13px; }
+    input, textarea { width: 100%; padding: 13px; border: 1px solid #d6dce5; border-radius: 7px; font: inherit; background: #fff; }
+    textarea { min-height: 120px; resize: vertical; }
+    .contact-form button { cursor: pointer; font: inherit; border: 0; }
+    footer { background: #0b1220; color: #d5dce7; padding: 28px 0; text-align: center; }
+    footer strong { color: white; }
+    .whatsapp {
+      position: fixed; right: 18px; bottom: 18px; z-index: 20;
+      background: #20c766; color: white; padding: 13px 17px; border-radius: 50px;
+      font-weight: 800; box-shadow: 0 5px 18px #0003;
+    }
+    @media (max-width: 760px) {
+      .menu-btn { display: block; }
+      nav { display: none; position: absolute; left: 0; right: 0; top: 70px; background: var(--navy); padding: 18px 4%; flex-direction: column; align-items: flex-start; gap: 15px; }
+      nav.open { display: flex; }
+      .hero { min-height: 520px; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .cards, .projects-grid { grid-template-columns: 1fr; }
+      section { padding: 58px 0; }
+      .about-copy h2 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">AK <span>BUSINESS</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="eyebrow">Building Demolition • Dismantling • Site Clearance</div>
+        <h1>SAFE & CONTROLLED <span>DEMOLITION</span></h1>
+        <p>Welcome to AK Enterprises. We provide building demolition and site-clearance services with a focus on careful planning, safety and responsible work practices. Contact us to discuss your site and demolition requirements.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#services">Explore Services</a>
+          <a class="btn btn-outline" href="https://wa.me/917797412311?text=Hello%20AK%20Business%2C%20I%20would%20like%20to%20discuss%20a%20construction%20project." target="_blank" rel="noopener">Contact on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <img class="about-image" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85" alt="Building exterior reference image">
+        <div class="about-copy">
+          <div class="eyebrow">About our company</div>
+          <h2>Demolition planned with care.</h2>
+          <p class="muted">AK Enterprises is a building demolition business. We discuss each site, structure, access requirements and project scope before work begins. Contact us to discuss your demolition needs.</p>
+          <ul class="check-list">
+            <li>Residential and commercial building demolition</li>
+            <li>Selective demolition and dismantling enquiries</li>
+            <li>Demolition planning and site-clearance coordination</li>
+            <li>Direct communication with our team</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Discuss Your Project</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">What we do</div>
+          <h2>Our Demolition & Cutting Services</h2>
+          <p>AK ENTERPRISES offers building demolition, dismantling, core cutting and chipping enquiries. Site inspection, permissions, safety arrangements, scope and pricing must be confirmed before work begins.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="symbol">🏠</div><h3>Residential Building Demolition</h3><p>Demolition enquiries for houses and residential structures, subject to site assessment and required approvals.</p></article>
+          <article class="card"><div class="symbol">🏢</div><h3>Commercial Building Demolition</h3><p>Demolition enquiries for shops, offices and other commercial buildings.</p></article>
+          <article class="card"><div class="symbol">🧱</div><h3>Selective Demolition</h3><p>Careful removal of selected building sections or elements after professional assessment.</p></article>
+          <article class="card"><div class="symbol">🏗️</div><h3>Structure Dismantling</h3><p>Enquire about dismantling work based on the structure, site conditions and approved method.</p></article>
+          <article class="card"><div class="symbol">⚙️</div><h3>Core Cutting & Chipping</h3><p>Enquiries for concrete core cutting, cutting and chipping work, subject to site assessment.</p></article>
+          <article class="card"><div class="symbol">📐</div><h3>Demolition Planning</h3><p>Discuss site assessment, work scope, access, safety planning and required permissions.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Project gallery</div>
+          <h2>Demolition & Site Work</h2>
+          <p>These are sample reference images only, not verified completed demolition projects by AK Enterprises. Replace them with your own genuine work photos.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Demolition site reference image"><div><h3>Demolition Site</h3><p>Sample reference image</p></div></article>
+          <article class="project"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Structure dismantling reference image"><div><h3>Structure Dismantling</h3><p>Sample reference image</p></div></article>
+          <article class="project"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Site clearance reference image"><div><h3>Site Clearance</h3><p>Sample reference image</p></div></article>
+        </div>
+        <p class="note">Replace these sample images with your own project photos before presenting them as completed work.</p>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Why contact us</div>
+          <h2>Safety-conscious Planning and Clear Communication</h2>
+          <p>Every demolition job requires a site-specific assessment, appropriate permissions and a clear safety plan.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="symbol">💬</div><h3>Direct Discussion</h3><p>Speak with us about your requirements and questions.</p></article>
+          <article class="card"><div class="symbol">📋</div><h3>Clear Requirements</h3><p>Share your project details to help define the work needed.</p></article>
+          <article class="card"><div class="symbol">📅</div><h3>Project Planning</h3><p>Discuss the proposed schedule and safe work process before work begins.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Get in touch</div>
+          <h2>Let's Discuss Your Project</h2>
+          <p>Send your details using the form. It will open WhatsApp with your message ready to send.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-panel">
+            <h2>AK ENTERPRISES</h2>
+            <p>Building Demolition, Core Cutting & Site Clearance</p>
+            <p><strong>WhatsApp / Phone:</strong><br>+91 77974 12311</p>
+            <p><strong>Business enquiries</strong><br>Use the form or message us directly on WhatsApp.</p>
+            <a class="btn btn-primary" href="https://wa.me/917797412311" target="_blank" rel="noopener">Message Us</a>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <input id="customerName" type="text" placeholder="Your name" required>
+            <input id="customerPhone" type="tel" placeholder="Your phone number" required>
+            <input id="projectType" type="text" placeholder="Service required (e.g. building demolition or core cutting)" required>
+            <textarea id="projectMessage" placeholder="Tell us about your project..." required></textarea>
+            <button class="btn btn-primary" type="submit">Send Enquiry on WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>AK ENTERPRISES</strong><br>
+      Building Demolition, Core Cutting & Site Clearance<br>
+      <small>© <span id="year"></span> AK Enterprises. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/917797412311?text=Hello%20AK%20Business" target="_blank" rel="noopener" aria-label="Chat with AK Enterprises on WhatsApp">WhatsApp</a>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const name = document.getElementById('customerName').value.trim();
+      const phone = document.getElementById('customerPhone').value.trim();
+      const type = document.getElementById('projectType').value.trim();
+      const message = document.getElementById('projectMessage').value.trim();
+      const text = `Hello AK Enterprises!\nName: ${name}\nPhone: ${phone}\nProject: ${type}\nDetails: ${message}`;
+      const url = 'https://wa.me/917797412311?text=' + encodeURIComponent(text);
+      window.open(url, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
