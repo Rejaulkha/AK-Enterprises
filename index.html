@@ -3,8 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="AK Enterprises - Building Demolition, Core Cutting, Diamond Cutting and Site Clearance.">
+
+<meta name="description" content="AK Enterprises - Building Demolition, Core Cutting, Diamond Cutting, Concrete Chipping and Site Clearance.">
+
 <meta name="theme-color" content="#101827">
+
 <title>AK Enterprises | Demolition & Core Cutting</title>
 
 <style>
@@ -15,36 +18,69 @@
   --ink:#182230;
   --muted:#647184;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
+
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
   margin:0;
   font-family:Arial,Helvetica,sans-serif;
   color:var(--ink);
   background:var(--paper);
   line-height:1.6;
 }
-a{text-decoration:none;color:inherit}
-.container{width:min(1120px,92%);margin:auto}
 
-header{
-  background:#101827;
+a {
+  text-decoration:none;
+  color:inherit;
+}
+
+.container {
+  width:min(1120px,92%);
+  margin:auto;
+}
+
+/* HEADER */
+
+header {
+  background:var(--navy);
   color:white;
   position:sticky;
   top:0;
-  z-index:10;
+  z-index:100;
 }
-.nav{
+
+.nav {
   min-height:70px;
   display:flex;
   align-items:center;
   justify-content:space-between;
 }
-.brand{font-size:1.35rem;font-weight:900}
-.brand span{color:var(--orange)}
-nav{display:flex;gap:22px}
-nav a:hover{color:var(--orange)}
-.menu-btn{
+
+.brand {
+  font-size:1.5rem;
+  font-weight:900;
+}
+
+.brand span {
+  color:var(--orange);
+}
+
+nav {
+  display:flex;
+  gap:22px;
+}
+
+nav a:hover {
+  color:var(--orange);
+}
+
+.menu-btn {
   display:none;
   background:none;
   color:white;
@@ -53,257 +89,381 @@ nav a:hover{color:var(--orange)}
   border-radius:8px;
 }
 
-.hero{
+/* HERO */
+
+.hero {
   color:white;
   min-height:570px;
   display:flex;
   align-items:center;
   background:
   linear-gradient(90deg,rgba(9,16,28,.94),rgba(9,16,28,.65)),
-  url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1800&q=85') center/cover;
+  url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1800&q=85')
+  center/cover;
 }
-.hero-content{max-width:720px;padding:80px 0}
-.eyebrow{
+
+.hero-content {
+  max-width:720px;
+  padding:80px 0;
+}
+
+.eyebrow {
   color:var(--orange);
   text-transform:uppercase;
   letter-spacing:2px;
   font-weight:bold;
   font-size:.82rem;
 }
-h1{
+
+h1 {
   font-size:clamp(2.5rem,7vw,4.7rem);
   line-height:1.05;
-  margin:14px 0 20px;
+  margin:15px 0;
 }
-h1 span{color:var(--orange)}
-.hero p{color:#e0e5ed;font-size:1.08rem}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{
-  display:inline-block;
-  padding:13px 21px;
-  border-radius:7px;
-  font-weight:bold;
-  border:2px solid transparent;
-}
-.btn-primary{background:var(--orange);color:#151b24}
-.btn-outline{border-color:white;color:white}
 
-section{padding:76px 0}
-.section-head{
+.hero p {
+  font-size:1.1rem;
+  color:#e5e7eb;
+}
+
+.btn {
+  display:inline-block;
+  padding:13px 24px;
+  border-radius:8px;
+  font-weight:bold;
+  border:none;
+  cursor:pointer;
+}
+
+.btn-primary {
+  background:var(--orange);
+  color:#101827;
+}
+
+.btn-primary:hover {
+  background:#ffc15c;
+}
+
+.btn-outline {
+  border:1px solid white;
+  color:white;
+  margin-left:10px;
+}
+
+/* SECTIONS */
+
+section {
+  padding:75px 0;
+}
+
+.section-head {
   text-align:center;
   max-width:700px;
-  margin:0 auto 38px;
+  margin:0 auto 40px;
 }
-.section-head h2{
-  font-size:clamp(1.8rem,4vw,2.6rem);
-  color:var(--navy);
+
+.section-head h2 {
+  font-size:2rem;
   margin:8px 0;
 }
-.section-head p,.muted{color:var(--muted)}
 
-.about-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:42px;
-  align-items:center;
-}
-.about-image{
-  width:100%;
-  min-height:310px;
-  object-fit:cover;
-  border-radius:14px;
-}
-.about-copy h2{color:var(--navy);font-size:2.2rem}
-.check-list{padding:0;list-style:none}
-.check-list li{margin:12px 0}
-.check-list li:before{
-  content:"✓";
-  color:#d88b08;
-  font-weight:900;
-  margin-right:10px;
+.section-head p {
+  color:var(--muted);
 }
 
-.services{background:white}
-.cards{
+/* SERVICES */
+
+.cards {
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:20px;
+  gap:22px;
 }
-.card{
-  background:white;
-  border:1px solid #e7eaf0;
-  border-radius:13px;
-  padding:25px;
-  box-shadow:0 8px 24px #1724380b;
-}
-.card .symbol{font-size:2rem}
-.card h3{color:var(--navy)}
-.card p{color:var(--muted);margin:0}
 
-/* MACHINE GALLERY */
-.projects-grid{
+.card {
+  background:white;
+  padding:28px;
+  border-radius:14px;
+  box-shadow:0 5px 20px #00000008;
+  border-bottom:3px solid var(--orange);
+}
+
+.symbol {
+  font-size:2.2rem;
+}
+
+.card h3 {
+  margin:10px 0;
+}
+
+.card p {
+  color:var(--muted);
+}
+
+/* MACHINE PHOTOS */
+
+#projects {
+  background:#e9edf2;
+}
+
+.projects-grid {
   display:grid;
   grid-template-columns:repeat(2,1fr);
   gap:25px;
 }
-.project{
+
+.project {
+  background:white;
   border-radius:14px;
   overflow:hidden;
-  background:white;
-  box-shadow:0 8px 24px #17243812;
+  box-shadow:0 5px 20px #00000010;
 }
-.project img{
+
+.project img {
   display:block;
   width:100%;
-  height:350px;
-  object-fit:contain;
-  background:#fff;
-  padding:15px;
+  height:300px;
+  object-fit:cover;
 }
-.project div{padding:18px 22px}
-.project h3{color:var(--navy);margin:0 0 5px}
-.project p{color:var(--muted);margin:0}
 
-.contact-grid{
+.project div {
+  padding:20px;
+}
+
+.project h3 {
+  margin:0 0 8px;
+}
+
+.project p {
+  color:var(--muted);
+}
+
+/* WHY US */
+
+.why {
+  background:white;
+}
+
+/* CONTACT */
+
+.contact {
+  background:var(--navy);
+  color:white;
+}
+
+.contact .section-head p {
+  color:#cbd5e1;
+}
+
+.contact-grid {
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:35px;
+  gap:30px;
 }
-.contact-panel,.contact-form{
-  background:white;
-  padding:25px;
-  border-radius:13px;
+
+.contact-panel,
+.contact-form {
+  background:#1b293c;
+  padding:30px;
+  border-radius:14px;
 }
+
+.contact-panel h2 {
+  color:var(--orange);
+}
+
+.contact-form {
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
 .contact-form input,
-.contact-form textarea{
+.contact-form textarea {
   width:100%;
   padding:14px;
-  margin-bottom:14px;
-  border:1px solid #ddd;
-  border-radius:7px;
-  font:inherit;
-}
-.contact-form textarea{min-height:130px}
-.contact-form button{
-  cursor:pointer;
-  font:inherit;
-  border:0;
-}
-
-footer{
-  background:#0b1220;
-  color:#d5dce7;
-  padding:28px 0;
-  text-align:center;
-}
-footer strong{color:white}
-
-.whatsapp{
-  position:fixed;
-  right:18px;
-  bottom:18px;
-  z-index:20;
-  background:#20c766;
+  border-radius:8px;
+  border:1px solid #526075;
+  background:#101827;
   color:white;
-  padding:13px 17px;
-  border-radius:50px;
-  font-weight:800;
+  font-size:1rem;
 }
 
-@media(max-width:760px){
-  .menu-btn{display:block}
-  nav{
+.contact-form textarea {
+  min-height:130px;
+  resize:vertical;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color:#aab4c3;
+}
+
+/* FOOTER */
+
+footer {
+  background:#080e18;
+  color:white;
+  text-align:center;
+  padding:30px 0;
+}
+
+footer small {
+  color:#9ca3af;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#25D366;
+  color:white;
+  padding:14px 20px;
+  border-radius:30px;
+  font-weight:bold;
+  z-index:99;
+  box-shadow:0 4px 15px #0004;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px) {
+
+  .menu-btn {
+    display:block;
+  }
+
+  nav {
     display:none;
     position:absolute;
-    left:0;right:0;top:70px;
+    top:70px;
+    left:0;
+    width:100%;
     background:var(--navy);
-    padding:18px 4%;
     flex-direction:column;
+    padding:20px;
     gap:15px;
   }
-  nav.open{display:flex}
-  .hero{min-height:520px}
-  .about-grid,.contact-grid{grid-template-columns:1fr}
-  .cards,.projects-grid{grid-template-columns:1fr}
-  .project img{height:300px}
-  section{padding:58px 0}
+
+  nav.open {
+    display:flex;
+  }
+
+  .hero {
+    min-height:500px;
+  }
+
+  .cards {
+    grid-template-columns:1fr;
+  }
+
+  .projects-grid {
+    grid-template-columns:1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns:1fr;
+  }
+
+  .btn-outline {
+    margin:10px 0 0;
+  }
+
+  .project img {
+    height:250px;
+  }
+
+  section {
+    padding:55px 0;
+  }
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
 <div class="container nav">
-<a class="brand" href="#home">AK <span>ENTERPRISES</span></a>
-<button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+
+<a href="#" class="brand">
+AK <span>ENTERPRISES</span>
+</a>
+
+<button class="menu-btn" id="menuBtn">
+☰ Menu
+</button>
+
 <nav id="navLinks">
 <a href="#home">Home</a>
-<a href="#about">About</a>
 <a href="#services">Services</a>
 <a href="#projects">Machines</a>
+<a href="#about">About</a>
 <a href="#contact">Contact</a>
 </nav>
+
 </div>
 </header>
 
 <main>
 
+<!-- HERO -->
+
 <section class="hero" id="home">
-<div class="container hero-content">
-<div class="eyebrow">Building Demolition • Core Cutting • Diamond Cutting</div>
-<h1>AK ENTERPRISES <span>PROFESSIONAL WORK</span></h1>
-<p>
-Welcome to AK Enterprises. We provide building demolition,
-core cutting, diamond cutting, concrete cutting, chipping
-and site clearance services.
-</p>
-<div class="actions">
-<a class="btn btn-primary" href="#services">Explore Services</a>
-<a class="btn btn-outline" href="https://wa.me/917797412311" target="_blank">Contact on WhatsApp</a>
-</div>
-</div>
-</section>
-
-<section id="about">
-<div class="container about-grid">
-<img class="about-image"
-src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85"
-alt="Building exterior">
-<div class="about-copy">
-<div class="eyebrow">About Our Company</div>
-<h2>AK Enterprises</h2>
-<p class="muted">
-We provide demolition and concrete cutting services.
-Our team focuses on project requirements, careful planning
-and responsible work practices.
-</p>
-<ul class="check-list">
-<li>Building Demolition</li>
-<li>Core Cutting Work</li>
-<li>Diamond Wall Cutting</li>
-<li>Concrete Cutting & Chipping</li>
-<li>Structure Dismantling</li>
-<li>Site Clearance</li>
-</ul>
-<a class="btn btn-primary" href="#contact">Discuss Your Project</a>
-</div>
-</div>
-</section>
-
-<section class="services" id="services">
 <div class="container">
+<div class="hero-content">
+
+<div class="eyebrow">
+Professional Construction Services
+</div>
+
+<h1>
+Building Demolition &
+Concrete Cutting Experts
+</h1>
+
+<p>
+AK Enterprises provides Building Demolition,
+Core Cutting, Diamond Cutting, Concrete Chipping
+and Site Clearance services with professional teamwork.
+</p>
+
+<a href="#contact" class="btn btn-primary">
+Get a Quote
+</a>
+
+<a href="https://wa.me/917797412311"
+class="btn btn-outline"
+target="_blank">
+WhatsApp Us
+</a>
+
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+<div class="container">
+
 <div class="section-head">
 <div class="eyebrow">What We Do</div>
 <h2>Our Professional Services</h2>
-<p>Contact AK Enterprises for demolition, core cutting and concrete cutting enquiries.</p>
+<p>
+Contact AK Enterprises for demolition,
+core cutting and concrete cutting enquiries.
+</p>
 </div>
 
 <div class="cards">
+
 <article class="card">
 <div class="symbol">🏠</div>
 <h3>Building Demolition</h3>
-<p>Residential and commercial building demolition enquiries.</p>
+<p>Residential and commercial building demolition work.</p>
 </article>
 
 <article class="card">
@@ -315,7 +475,7 @@ and responsible work practices.
 <article class="card">
 <div class="symbol">💎</div>
 <h3>Diamond Cutting</h3>
-<p>Professional concrete and wall cutting enquiries.</p>
+<p>Professional concrete and wall cutting services.</p>
 </article>
 
 <article class="card">
@@ -333,57 +493,77 @@ and responsible work practices.
 <article class="card">
 <div class="symbol">🚧</div>
 <h3>Site Clearance</h3>
-<p>Site cleaning and debris removal enquiries.</p>
+<p>Site cleaning and debris removal services.</p>
 </article>
+
 </div>
 </div>
 </section>
 
-<!-- ONLY TWO MACHINE PHOTOS -->
+<!-- MACHINE PHOTOS -->
+
 <section id="projects">
 <div class="container">
 
 <div class="section-head">
 <div class="eyebrow">Our Machines</div>
 <h2>Core Cutting & Diamond Cutting Machines</h2>
-<p>Professional equipment used for concrete drilling and cutting work.</p>
+<p>
+Professional equipment used for concrete drilling
+and cutting work.
+</p>
 </div>
 
 <div class="projects-grid">
 
 <article class="project">
+
 <img
 src="core-cutting-machine.jpg"
-alt="AK Enterprises Core Cutting Machine">
+alt="AK Enterprises Core Cutting Machine"
+loading="lazy">
+
 <div>
 <h3>Core Cutting Machine</h3>
 <p>Concrete Core Drilling & Core Cutting</p>
 </div>
+
 </article>
 
 <article class="project">
+
 <img
 src="diamond-cutting-machine.webp"
-alt="AK Enterprises Diamond Cutting Machine">
+alt="AK Enterprises Diamond Cutting Machine"
+loading="lazy">
+
 <div>
 <h3>Diamond Cutting Machine</h3>
 <p>Wall Cutting & Concrete Cutting</p>
 </div>
+
 </article>
 
 </div>
 </div>
 </section>
 
-<section class="why">
+<!-- ABOUT / WHY US -->
+
+<section class="why" id="about">
 <div class="container">
+
 <div class="section-head">
 <div class="eyebrow">Why Contact Us</div>
 <h2>Professional Team Work</h2>
-<p>Contact our team to discuss your project requirements.</p>
+<p>
+AK Enterprises focuses on professional teamwork,
+modern equipment and project planning.
+</p>
 </div>
 
 <div class="cards">
+
 <article class="card">
 <div class="symbol">👷</div>
 <h3>Experienced Team</h3>
@@ -401,33 +581,78 @@ alt="AK Enterprises Diamond Cutting Machine">
 <h3>Project Planning</h3>
 <p>Site assessment and work planning.</p>
 </article>
+
 </div>
 </div>
 </section>
 
+<!-- CONTACT -->
+
 <section class="contact" id="contact">
 <div class="container">
+
 <div class="section-head">
 <div class="eyebrow">Get In Touch</div>
 <h2>Let's Discuss Your Project</h2>
-<p>Send your details using the form. Your message will open in WhatsApp.</p>
+<p>
+Send your details using the form.
+Your message will open in WhatsApp.
+</p>
 </div>
 
 <div class="contact-grid">
 
 <div class="contact-panel">
+
 <h2>AK ENTERPRISES</h2>
-<p>Building Demolition, Core Cutting & Diamond Cutting</p>
-<p><strong>WhatsApp / Phone:</strong><br>+91 77974 12311</p>
-<a class="btn btn-primary" href="https://wa.me/917797412311" target="_blank">Message Us</a>
+
+<p>
+Building Demolition, Core Cutting,
+Diamond Cutting & Site Clearance
+</p>
+
+<p>
+<strong>WhatsApp / Phone:</strong><br>
++91 77974 12311
+</p>
+
+<a class="btn btn-primary"
+href="https://wa.me/917797412311"
+target="_blank">
+Message Us
+</a>
+
 </div>
 
 <form class="contact-form" id="contactForm">
-<input id="customerName" type="text" placeholder="Your name" required>
-<input id="customerPhone" type="tel" placeholder="Your phone number" required>
-<input id="projectType" type="text" placeholder="Service required" required>
-<textarea id="projectMessage" placeholder="Tell us about your project..." required></textarea>
-<button class="btn btn-primary" type="submit">Send Enquiry on WhatsApp</button>
+
+<input
+id="customerName"
+type="text"
+placeholder="Your name"
+required>
+
+<input
+id="customerPhone"
+type="tel"
+placeholder="Your phone number"
+required>
+
+<input
+id="projectType"
+type="text"
+placeholder="Service required"
+required>
+
+<textarea
+id="projectMessage"
+placeholder="Tell us about your project..."
+required></textarea>
+
+<button class="btn btn-primary" type="submit">
+Send Enquiry on WhatsApp
+</button>
+
 </form>
 
 </div>
@@ -436,49 +661,78 @@ alt="AK Enterprises Diamond Cutting Machine">
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
 <div class="container">
+
 <strong>AK ENTERPRISES</strong><br>
-Building Demolition • Core Cutting • Diamond Cutting<br>
-<small>© <span id="year"></span> AK Enterprises. All rights reserved.</small>
+
+Building Demolition • Core Cutting •
+Diamond Cutting • Site Clearance
+
+<br>
+
+<small>
+© <span id="year"></span>
+AK Enterprises. All rights reserved.
+</small>
+
 </div>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/917797412311" target="_blank">WhatsApp</a>
+<!-- WHATSAPP FLOATING BUTTON -->
+
+<a class="whatsapp"
+href="https://wa.me/917797412311"
+target="_blank">
+WhatsApp
+</a>
+
+<!-- JAVASCRIPT -->
 
 <script>
-const menuBtn=document.getElementById('menuBtn');
-const navLinks=document.getElementById('navLinks');
 
-menuBtn.addEventListener('click',()=>{
-navLinks.classList.toggle('open');
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
 });
 
-navLinks.querySelectorAll('a').forEach(link=>{
-link.addEventListener('click',()=>{
-navLinks.classList.remove('open');
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+  });
 });
-});
 
-document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('year').textContent =
+new Date().getFullYear();
 
-document.getElementById('contactForm').addEventListener('submit',function(event){
-event.preventDefault();
+document.getElementById('contactForm')
+.addEventListener('submit', function(event) {
 
-const name=document.getElementById('customerName').value.trim();
-const phone=document.getElementById('customerPhone').value.trim();
-const type=document.getElementById('projectType').value.trim();
-const message=document.getElementById('projectMessage').value.trim();
+  event.preventDefault();
 
-const text=`Hello AK Enterprises!
+  const name = document.getElementById('customerName').value.trim();
+  const phone = document.getElementById('customerPhone').value.trim();
+  const type = document.getElementById('projectType').value.trim();
+  const message = document.getElementById('projectMessage').value.trim();
+
+  const text = `Hello AK Enterprises!
 Name: ${name}
 Phone: ${phone}
 Project: ${type}
 Details: ${message}`;
 
-const url='https://wa.me/917797412311?text='+encodeURIComponent(text);
-window.open(url,'_blank','noopener');
+  const url =
+  'https://wa.me/917797412311?text=' +
+  encodeURIComponent(text);
+
+  window.open(url, '_blank');
+
 });
+
 </script>
 
 </body>
