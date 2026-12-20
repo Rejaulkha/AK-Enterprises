@@ -1,20 +1,18 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>AK Enterprises | Diamond Cutting, Core Cutting & Demolition Services</title>
 
-<meta name="description" content="AK Enterprises provides professional Diamond Cutting, Diamond Wall Cutting, Core Cutting, Concrete Cutting, Building Demolition, Chipping and Site Clearance services. Contact us for professional construction services.">
+<meta name="description" content="AK Enterprises, founded by Abdul Kadir, provides professional Diamond Cutting, Core Cutting, Concrete Cutting, Building Demolition, Chipping and Site Clearance services.">
 
-<meta name="keywords" content="AK Enterprises, Diamond Cutting, Diamond Wall Cutting, Diamond Cutting Contractor, Core Cutting Services, Concrete Cutting, Wall Cutting, Building Demolition, Concrete Chipping, Structure Dismantling, Site Clearance">
+<meta name="keywords" content="AK Enterprises, Abdul Kadir, Diamond Cutting, Core Cutting, Concrete Cutting, Building Demolition, Wall Cutting, Chipping, Site Clearance">
 
 <meta name="robots" content="index, follow">
-
-<meta name="author" content="AK Enterprises">
-
+<meta name="author" content="Abdul Kadir">
 <meta name="theme-color" content="#101827">
 
 <meta name="google-site-verification" content="lFVZvjz3OT8OZI_W-H14gfuKK9CtwvsG0x7bbwoqOmc">
@@ -22,22 +20,18 @@
 <link rel="canonical" href="https://rejaulkha.github.io/AK-Enterprises/">
 
 <style>
-
 :root {
   --navy:#101827;
   --orange:#f5a623;
+  --gold:#d6a84b;
   --paper:#f5f6f8;
   --ink:#182230;
   --muted:#647184;
 }
 
-* {
-  box-sizing:border-box;
-}
+* { box-sizing:border-box; }
 
-html {
-  scroll-behavior:smooth;
-}
+html { scroll-behavior:smooth; }
 
 body {
   margin:0;
@@ -47,10 +41,7 @@ body {
   line-height:1.6;
 }
 
-a {
-  text-decoration:none;
-  color:inherit;
-}
+a { text-decoration:none; color:inherit; }
 
 .container {
   width:min(1120px,92%);
@@ -65,6 +56,7 @@ header {
   position:sticky;
   top:0;
   z-index:100;
+  border-bottom:2px solid var(--gold);
 }
 
 .nav {
@@ -79,18 +71,14 @@ header {
   font-weight:900;
 }
 
-.brand span {
-  color:var(--orange);
-}
+.brand span { color:var(--gold); }
 
 nav {
   display:flex;
   gap:22px;
 }
 
-nav a:hover {
-  color:var(--orange);
-}
+nav a:hover { color:var(--gold); }
 
 .menu-btn {
   display:none;
@@ -109,18 +97,18 @@ nav a:hover {
   display:flex;
   align-items:center;
   background:
-  linear-gradient(90deg,rgba(9,16,28,.94),rgba(9,16,28,.65)),
+  linear-gradient(90deg,rgba(9,16,28,.95),rgba(9,16,28,.68)),
   url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1800&q=85')
   center/cover;
 }
 
 .hero-content {
-  max-width:780px;
+  max-width:800px;
   padding:80px 0;
 }
 
 .eyebrow {
-  color:var(--orange);
+  color:var(--gold);
   text-transform:uppercase;
   letter-spacing:2px;
   font-weight:bold;
@@ -138,6 +126,26 @@ h1 {
   color:#e5e7eb;
 }
 
+.founder-tag {
+  display:inline-block;
+  margin:12px 0 20px;
+  padding:10px 16px;
+  border-left:3px solid var(--gold);
+  background:#ffffff12;
+  border-radius:5px;
+}
+
+.founder-tag strong {
+  color:var(--gold);
+  display:block;
+  font-size:1.1rem;
+}
+
+.founder-tag span {
+  color:#e5e7eb;
+  font-size:.85rem;
+}
+
 .btn {
   display:inline-block;
   padding:13px 24px;
@@ -152,9 +160,7 @@ h1 {
   color:#101827;
 }
 
-.btn-primary:hover {
-  background:#ffc15c;
-}
+.btn-primary:hover { background:#ffc15c; }
 
 .btn-outline {
   border:1px solid white;
@@ -164,9 +170,7 @@ h1 {
 
 /* SECTIONS */
 
-section {
-  padding:75px 0;
-}
+section { padding:75px 0; }
 
 .section-head {
   text-align:center;
@@ -180,9 +184,7 @@ section {
   margin:8px 0;
 }
 
-.section-head p {
-  color:var(--muted);
-}
+.section-head p { color:var(--muted); }
 
 /* SERVICES */
 
@@ -201,27 +203,17 @@ section {
   transition:transform .2s;
 }
 
-.card:hover {
-  transform:translateY(-5px);
-}
+.card:hover { transform:translateY(-5px); }
 
-.symbol {
-  font-size:2.2rem;
-}
+.symbol { font-size:2.2rem; }
 
-.card h3 {
-  margin:10px 0;
-}
+.card h3 { margin:10px 0; }
 
-.card p {
-  color:var(--muted);
-}
+.card p { color:var(--muted); }
 
-/* MACHINE PHOTOS */
+/* MACHINES */
 
-#projects {
-  background:#e9edf2;
-}
+#projects { background:#e9edf2; }
 
 .projects-grid {
   display:grid;
@@ -243,22 +235,59 @@ section {
   object-fit:cover;
 }
 
-.project div {
-  padding:20px;
+.project div { padding:20px; }
+
+.project h3 { margin:0 0 8px; }
+
+.project p { color:var(--muted); }
+
+/* ABOUT */
+
+.why { background:white; }
+
+.founder-card {
+  max-width:720px;
+  margin:0 auto 40px;
+  padding:35px 25px;
+  text-align:center;
+  color:white;
+  background:linear-gradient(135deg,#101827,#26364d);
+  border:1px solid var(--gold);
+  border-radius:18px;
+  box-shadow:0 12px 30px #00000015;
 }
 
-.project h3 {
-  margin:0 0 8px;
+.founder-icon {
+  width:85px;
+  height:85px;
+  margin:0 auto 18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  background:#d6a84b20;
+  border:2px solid var(--gold);
+  color:var(--gold);
+  font-size:2rem;
+  font-weight:900;
 }
 
-.project p {
-  color:var(--muted);
+.founder-card h3 {
+  color:var(--gold);
+  font-size:1.9rem;
+  margin:8px 0;
 }
 
-/* WHY US */
+.founder-card .designation {
+  color:white;
+  font-weight:bold;
+  letter-spacing:1px;
+}
 
-.why {
-  background:white;
+.founder-card p {
+  color:#cbd5e1;
+  max-width:550px;
+  margin:12px auto 0;
 }
 
 /* CONTACT */
@@ -268,9 +297,7 @@ section {
   color:white;
 }
 
-.contact .section-head p {
-  color:#cbd5e1;
-}
+.contact .section-head p { color:#cbd5e1; }
 
 .contact-grid {
   display:grid;
@@ -285,8 +312,11 @@ section {
   border-radius:14px;
 }
 
-.contact-panel h2 {
-  color:var(--orange);
+.contact-panel h2 { color:var(--gold); }
+
+.contact-panel .owner {
+  color:var(--gold);
+  font-weight:bold;
 }
 
 .contact-form {
@@ -323,11 +353,17 @@ footer {
   color:white;
   text-align:center;
   padding:30px 0;
+  border-top:2px solid var(--gold);
 }
 
-footer small {
-  color:#9ca3af;
+footer strong { color:var(--gold); }
+
+footer .footer-owner {
+  color:#e5e7eb;
+  margin:8px 0;
 }
+
+footer small { color:#9ca3af; }
 
 /* WHATSAPP */
 
@@ -347,10 +383,7 @@ footer small {
 /* MOBILE */
 
 @media(max-width:768px) {
-
-  .menu-btn {
-    display:block;
-  }
+  .menu-btn { display:block; }
 
   nav {
     display:none;
@@ -364,13 +397,9 @@ footer small {
     gap:15px;
   }
 
-  nav.open {
-    display:flex;
-  }
+  nav.open { display:flex; }
 
-  .hero {
-    min-height:500px;
-  }
+  .hero { min-height:500px; }
 
   .cards,
   .projects-grid,
@@ -378,20 +407,12 @@ footer small {
     grid-template-columns:1fr;
   }
 
-  .btn-outline {
-    margin:10px 0 0;
-  }
+  .btn-outline { margin:10px 0 0; }
 
-  .project img {
-    height:250px;
-  }
+  .project img { height:250px; }
 
-  section {
-    padding:55px 0;
-  }
-
+  section { padding:55px 0; }
 }
-
 </style>
 </head>
 
@@ -406,9 +427,7 @@ footer small {
 AK <span>ENTERPRISES</span>
 </a>
 
-<button class="menu-btn" id="menuBtn">
-☰ Menu
-</button>
+<button class="menu-btn" id="menuBtn">☰ Menu</button>
 
 <nav id="navLinks">
 <a href="#home">Home</a>
@@ -429,13 +448,9 @@ AK <span>ENTERPRISES</span>
 <div class="container">
 <div class="hero-content">
 
-<div class="eyebrow">
-Professional Construction Services
-</div>
+<div class="eyebrow">Professional Construction Services</div>
 
-<h1>
-AK Enterprises – Professional Diamond Cutting & Demolition Services
-</h1>
+<h1>AK Enterprises – Professional Diamond Cutting & Demolition Services</h1>
 
 <p>
 AK Enterprises provides professional Diamond Cutting,
@@ -444,9 +459,14 @@ Building Demolition, Concrete Chipping and Site Clearance
 services with professional teamwork and modern equipment.
 </p>
 
-<a href="#contact" class="btn btn-primary">
-Get a Quote
-</a>
+<div class="founder-tag">
+<strong>Abdul Kadir</strong>
+<span>Founder & Managing Director</span>
+</div>
+
+<br>
+
+<a href="#contact" class="btn btn-primary">Get a Quote</a>
 
 <a href="https://wa.me/917797412311"
 class="btn btn-outline"
@@ -465,17 +485,13 @@ WhatsApp Us
 <div class="container">
 
 <div class="section-head">
-
 <div class="eyebrow">AK Enterprises Services</div>
-
 <h2>Diamond Cutting, Core Cutting & Demolition Services</h2>
-
 <p>
 Professional Diamond Wall Cutting, Concrete Cutting,
 Core Drilling, Building Demolition, Chipping and
 Site Clearance Services.
 </p>
-
 </div>
 
 <div class="cards">
@@ -483,55 +499,37 @@ Site Clearance Services.
 <article class="card">
 <div class="symbol">💎</div>
 <h3>Diamond Cutting Services</h3>
-<p>
-Professional diamond cutting for concrete walls
-and other suitable concrete structures.
-</p>
+<p>Professional diamond cutting for concrete walls and other suitable concrete structures.</p>
 </article>
 
 <article class="card">
 <div class="symbol">⚙️</div>
 <h3>Core Cutting Services</h3>
-<p>
-Professional concrete core drilling and
-precision hole cutting services.
-</p>
+<p>Professional concrete core drilling and precision hole cutting services.</p>
 </article>
 
 <article class="card">
 <div class="symbol">🧱</div>
 <h3>Concrete Cutting & Chipping</h3>
-<p>
-Concrete cutting, breaking, chipping and
-removal work for construction projects.
-</p>
+<p>Concrete cutting, breaking, chipping and removal work for construction projects.</p>
 </article>
 
 <article class="card">
 <div class="symbol">🏠</div>
 <h3>Building Demolition</h3>
-<p>
-Residential and commercial building
-demolition work based on site assessment.
-</p>
+<p>Residential and commercial building demolition work based on site assessment.</p>
 </article>
 
 <article class="card">
 <div class="symbol">🏗️</div>
 <h3>Structure Dismantling</h3>
-<p>
-Selective structure dismantling and
-controlled removal services.
-</p>
+<p>Selective structure dismantling and controlled removal services.</p>
 </article>
 
 <article class="card">
 <div class="symbol">🚧</div>
 <h3>Site Clearance</h3>
-<p>
-Construction site cleaning, debris
-removal and site clearance services.
-</p>
+<p>Construction site cleaning, debris removal and site clearance services.</p>
 </article>
 
 </div>
@@ -544,69 +542,69 @@ removal and site clearance services.
 <div class="container">
 
 <div class="section-head">
-
 <div class="eyebrow">Our Machines</div>
-
 <h2>Core Cutting & Diamond Cutting Machines</h2>
-
-<p>
-Professional equipment used for concrete
-drilling, wall cutting and concrete cutting work.
-</p>
-
+<p>Professional equipment used for concrete drilling, wall cutting and concrete cutting work.</p>
 </div>
 
 <div class="projects-grid">
 
 <article class="project">
-
-<img
-src="core-cutting-machine.jpg"
+<img src="core-cutting-machine.jpg"
 alt="AK Enterprises professional Core Cutting Machine"
 loading="lazy">
-
 <div>
 <h3>Core Cutting Machine</h3>
 <p>Concrete Core Drilling & Core Cutting</p>
 </div>
-
 </article>
 
 <article class="project">
-
-<img
-src="diamond-cutting-machine.webp"
+<img src="diamond-cutting-machine.webp"
 alt="AK Enterprises Diamond Wall Cutting Machine"
 loading="lazy">
-
 <div>
 <h3>Diamond Cutting Machine</h3>
 <p>Diamond Wall Cutting & Concrete Cutting</p>
 </div>
-
 </article>
 
 </div>
 </div>
 </section>
 
-<!-- ABOUT -->
+<!-- ABOUT AND FOUNDER -->
 
 <section class="why" id="about">
 <div class="container">
 
 <div class="section-head">
+<div class="eyebrow">About AK Enterprises</div>
+<h2>Meet Our Founder</h2>
+<p>Leadership, professional teamwork and commitment to quality construction services.</p>
+</div>
 
-<div class="eyebrow">Why Contact Us</div>
+<div class="founder-card">
 
-<h2>Professional Team Work</h2>
+<div class="founder-icon">AK</div>
+
+<div class="eyebrow">FOUNDER & LEADERSHIP</div>
+
+<h3>Abdul Kadir</h3>
+
+<div class="designation">Founder & Managing Director</div>
 
 <p>
-AK Enterprises focuses on professional teamwork,
-modern equipment and project planning for
-cutting and demolition work.
+Abdul Kadir is the Founder and Managing Director of AK Enterprises.
+The company focuses on Diamond Cutting, Core Cutting,
+Concrete Cutting, Building Demolition and Site Clearance
+with professional teamwork and modern equipment.
 </p>
 
+</div>
+
+<div class="section-head">
+<h2>Why Choose AK Enterprises?</h2>
 </div>
 
 <div class="cards">
@@ -614,28 +612,19 @@ cutting and demolition work.
 <article class="card">
 <div class="symbol">👷</div>
 <h3>Professional Team</h3>
-<p>
-Discuss your construction and demolition
-requirements with our team.
-</p>
+<p>Discuss your construction and demolition requirements with our team.</p>
 </article>
 
 <article class="card">
 <div class="symbol">🛠️</div>
 <h3>Modern Equipment</h3>
-<p>
-Core cutting and diamond cutting
-equipment for suitable projects.
-</p>
+<p>Core cutting and diamond cutting equipment for suitable projects.</p>
 </article>
 
 <article class="card">
 <div class="symbol">📋</div>
 <h3>Project Planning</h3>
-<p>
-Site assessment, project discussion
-and work planning.
-</p>
+<p>Site assessment, project discussion and work planning.</p>
 </article>
 
 </div>
@@ -648,16 +637,9 @@ and work planning.
 <div class="container">
 
 <div class="section-head">
-
 <div class="eyebrow">Get In Touch</div>
-
 <h2>Contact AK Enterprises</h2>
-
-<p>
-Send your project details using the form.
-Your enquiry will open directly in WhatsApp.
-</p>
-
+<p>Send your project details using the form. Your enquiry will open directly in WhatsApp.</p>
 </div>
 
 <div class="contact-grid">
@@ -665,6 +647,9 @@ Your enquiry will open directly in WhatsApp.
 <div class="contact-panel">
 
 <h2>AK ENTERPRISES</h2>
+
+<p class="owner">Founder: Abdul Kadir</p>
+<p>Founder & Managing Director</p>
 
 <p>
 Diamond Cutting, Core Cutting,
@@ -688,28 +673,13 @@ Message Us
 
 <form class="contact-form" id="contactForm">
 
-<input
-id="customerName"
-type="text"
-placeholder="Your name"
-required>
+<input id="customerName" type="text" placeholder="Your name" required>
 
-<input
-id="customerPhone"
-type="tel"
-placeholder="Your phone number"
-required>
+<input id="customerPhone" type="tel" placeholder="Your phone number" required>
 
-<input
-id="projectType"
-type="text"
-placeholder="Service required"
-required>
+<input id="projectType" type="text" placeholder="Service required" required>
 
-<textarea
-id="projectMessage"
-placeholder="Tell us about your project..."
-required></textarea>
+<textarea id="projectMessage" placeholder="Tell us about your project..." required></textarea>
 
 <button class="btn btn-primary" type="submit">
 Send Enquiry on WhatsApp
@@ -728,16 +698,18 @@ Send Enquiry on WhatsApp
 <footer>
 <div class="container">
 
-<strong>AK ENTERPRISES</strong><br>
+<strong>AK ENTERPRISES</strong>
 
-Diamond Cutting • Core Cutting •
-Concrete Cutting • Building Demolition • Site Clearance
+<div class="footer-owner">
+Abdul Kadir | Founder & Managing Director
+</div>
+
+Diamond Cutting • Core Cutting • Concrete Cutting • Building Demolition • Site Clearance
 
 <br>
 
 <small>
-© <span id="year"></span>
-AK Enterprises. All rights reserved.
+© <span id="year"></span> AK Enterprises. All rights reserved.
 </small>
 
 </div>
@@ -755,7 +727,6 @@ WhatsApp
 <!-- JAVASCRIPT -->
 
 <script>
-
 const menuBtn = document.getElementById('menuBtn');
 const navLinks = document.getElementById('navLinks');
 
@@ -793,9 +764,7 @@ Details: ${message}`;
   encodeURIComponent(text);
 
   window.open(url, '_blank');
-
 });
-
 </script>
 
 </body>
